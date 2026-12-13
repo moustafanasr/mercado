@@ -1,0 +1,1 @@
+MERCADO V6 — static client preview. Upload all files to GitHub Pages root. Cart uses browser localStorage; no live checkout, payment or artwork upload. V6 binds desktop and mobile cart buttons directly to the drawer, updates expanded state and polishes cards and drawer. Prices are illustrative.
