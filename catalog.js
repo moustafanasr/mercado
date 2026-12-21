@@ -1,0 +1,40 @@
+/* Service taxonomy from client folders; gallery filenames are stable for later uploads. */
+const categories = [
+ {id:'acrylic',name:'Acrylic & Cladding',ar:'أكريليك وكلادينج',cover:'acrylic-display-box',description:'Custom acrylic fabrication, displays, lettering and machine covers.'},
+ {id:'stands',name:'Display Stands & Roll-ups',ar:'الاستاندات والرول أب',cover:'rollup-onebond-1',description:'Custom stands, roll-ups and desktop displays.'},
+ {id:'vinyl',name:'Vinyl & Branding',ar:'الفينيل والبراندنج',cover:'branded-fridge',description:'Vinyl applications for surfaces, windows, vehicles and equipment.'},
+ {id:'banners',name:'Banners & Awnings',ar:'البنرات والمظلات',cover:'printed-banner',description:'Custom printed banners and branded projecting displays.'},
+ {id:'laser',name:'Laser Engraving',ar:'الحفر بالليزر',cover:'laser-nameplate',description:'Personalised engraved plates and custom lettering.'},
+ {id:'gifts',name:'Corporate Gifts & Awards',ar:'الهدايا الدعائية والدروع',cover:'recognition-award',description:'Custom branded gifts and recognition pieces.'},
+ {id:'atm',name:'ATM Solutions',ar:'ماكينات الصرف',cover:null,description:'Custom projects for ATM machines. Scope confirmed during quotation.'},
+ {id:'industrial',name:'Industrial & Safety Signage',ar:'المصانع ولوحات السلامة',cover:'evacuation-sign',description:'Industrial guidance boards, safety displays and holders.'}
+];
+const services=[
+ ['acrylic','acrylic-cladding','Acrylic Stands & Cladding','استاندات أكريليك وكلادينج',['gate-sign-1','gate-sign-2']],
+ ['acrylic','acrylic-boxes','Acrylic Boxes & Displays','بوكسات أكريليك',['acrylic-display-box','clear-acrylic-box','feedback-box-front','feedback-box-angle']],
+ ['acrylic','acrylic-letters','Acrylic Letters & Logos','حروف ولوجوهات أكريليك',['acrylic-cables-logo','acrylic-steel-logo','acrylic-lab-lettering']],
+ ['acrylic','machine-covers','Machine Covers','كفر ماكينات',['machine-cover-1','machine-cover-2']],
+ ['acrylic','custom-kiosk','Custom Kiosk Projects','مشروعات أكشاك مخصصة',['ticket-kiosk']],
+ ['stands','wood-stands','Custom Wooden Cut-out Stands','أركت خشب',['wood-standees','wood-standee-1','wood-standee-2']],
+ ['stands','rollups','Roll-up Banners','رول أب',['rollup-onebond-1','rollup-onebond-2','rollup-deodorant','rollup-donjuan']],
+ ['stands','desktop-stands','Desktop Nameplates & Stands','قواعد مكتب',['desktop-nameplate']],
+ ['vinyl','print-cut','Print & Cut Vinyl','طباعة وقص الفينيل',[]],
+ ['vinyl','fridge-branding','Refrigerator Branding','فينيل ثلاجات',['branded-fridge']],
+ ['vinyl','wall-branding','Wall Vinyl Graphics','فينيل حوائط',['wall-graphic-1','wall-graphic-2','wall-graphic-3']],
+ ['vinyl','see-through','See-through Vinyl','فينيل سي ثرو',[]],
+ ['vinyl','vehicle-branding','Vehicle Branding','فينيل عربيات',[]],
+ ['vinyl','frosted-vinyl','Frosted Vinyl','فينيل مصنفر',[]],
+ ['banners','printed-banners','Printed Banners','بنرات مطبوعة',['printed-banner']],
+ ['banners','branded-awnings','Branded Awnings','مظلات دعائية',['branded-awning']],
+ ['laser','engraving','Laser Engraving & Nameplates','حفر ليزر ولوحات أسماء',['laser-nameplate']],
+ ['gifts','awards','Recognition Awards','دروع',['recognition-award']],
+ ['gifts','pens','Branded Pens','أقلام دعائية',['promotional-pen-1','promotional-pen-2','promotional-pen-3','promotional-pen-4']],
+ ['gifts','mugs','Branded Mugs','مجّات دعائية',['promotional-mug-1','promotional-mug-2']],
+ ['gifts','keyrings','Custom Keyrings','ميداليات دعائية',['engraved-keychain','promotional-keyring']],
+ ['gifts','giveaways','Corporate Giveaways','هدايا دعائية',['charging-cable','promotional-gift']],
+ ['atm','atm-projects','ATM Machine Projects','ماكينات صرف',[]],
+ ['industrial','safety-dashboards','Safety Dashboards','لوحات متابعة السلامة',[]],
+ ['industrial','guidance-signage','Industrial Guidance & Safety Signs','لوحات إرشادية',['evacuation-sign','no-smoking-sign','stop-sign','no-camera-sign','speed-limit-sign']],
+ ['industrial','sign-holders','Guidance Signs & Holders','لوحات إرشادية وجرابات',[]],
+ ['industrial','metal-signage','Sheet Metal Signage','لوحات صاج',['no-smoking-sign','stop-sign','speed-limit-sign']]
+].map(([category,id,name,ar,images])=>({category,id,name,ar,images}));
