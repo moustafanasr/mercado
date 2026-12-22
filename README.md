@@ -1,6 +1,19 @@
-# MERCADO V7 | Actual services catalog
-Based on GitHub V6 (3a76c03). Static HTML/CSS/JS, ready for GitHub Pages. No build required.
+# MERCADO V8 — Editorial Homepage / Client Preview
 
-Categories and services are in catalog.js. Add or replace gallery entries by placing optimized WebP files in assets/services/ and updating the corresponding images array. Cover can be set for each category; null/empty arrays show a visible placeholder. New client images were supplied in 02-Final-Images.rar; no generated photos have been substituted for missing service images.
+A client-preview static website (HTML, CSS, JS) building on MERCADO V7.
 
-This version uses a quote list instead of the old demo-priced checkout because actual dimensions, scope and commercial rates have not been supplied. The quote list is saved locally under a new storage key, so old demo cart data is not migrated. Contact and quote submissions are previews only. No backend, sending, payments or real uploads.
+## What changed
+- Homepage redesigned with editorial hero, benefit strip, featured projects, illustrated service-category grid, business-solutions story, project lookbook, process and call-to-action.
+- Inspired by MOO's visual-first merchandising structure, but created using MERCADO styling and supplied service images. No MOO code or images included.
+- Preserved the V7 taxonomy: 8 categories / 27 services, product galleries, search, quote list and responsive navigation.
+- Integrated and web-optimized 73 supplied images from Final Images2.rar into assets/services/fresh-00.webp through fresh-72.webp. Earlier service photographs remain present.
+- Price-on-request previews only; contact and quote submission are *not* transmitted to a server.
+
+## Run locally
+Open index.html with a browser or use a static local server. There is no build step. To deploy to GitHub Pages, upload the *contents* of this folder to the repo root (index.html at root).
+
+## Notes
+- Some gallery media is illustrative/edited, not verified production photos. Verify client ownership/permission before public commercial use.
+- Do not present this as a fully functioning WordPress/WooCommerce e-commerce system.
+- No browser interaction or responsive screenshot could be completed in the current environment; the browser was blocked. JavaScript syntax checks and asset existence checks were completed.
+- MOO provided structural inspiration only; keep MERCADO's distinctive branding and actual catalog.
